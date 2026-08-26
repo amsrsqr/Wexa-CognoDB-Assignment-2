@@ -7,7 +7,7 @@ import { listCandidates, candidateOverview, careerNetwork, connectedPeople, grap
 dotenv.config();
 const app = express();
 const port = Number(process.env.PORT || 4000);
-app.use(cors({ origin: process.env.CLIENT_ORIGIN || 'https://wexa-cogno-db-assignment.vercel.app/' }));
+app.use(cors({ origin: process.env.CLIENT_ORIGIN || 'https://wexa-cogno-db-assignment.vercel.app' }));
 app.use(express.json());
 
 async function runQuery(cypher, params = {}) {
